@@ -5,5 +5,5 @@ runs:
   steps:
     - name: Install requirements
       id: Install
-      run: "$GITHUB_ACTION_PATH/install.sh"
+      run: '"$GITHUB_ACTION_PATH/install.sh"'
       shell: bash
