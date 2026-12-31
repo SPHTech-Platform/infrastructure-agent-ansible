@@ -4,6 +4,9 @@ on:
 
 name: Release
 
+permissions:
+  contents: read
+
 jobs:
   pre_release_test:
     runs-on: ubuntu-latest
