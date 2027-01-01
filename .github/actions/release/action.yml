@@ -11,5 +11,7 @@ runs:
   steps:
     - name: Release
       id: release
-      run: ansible-galaxy role import --api-key ${{ inputs.galaxy_api_key }} newrelic infrastructure-agent-ansible
+      run: ansible-galaxy role import --api-key "$GALAXY_API_KEY" newrelic infrastructure-agent-ansible
       shell: bash
+      env:
+        GALAXY_API_KEY: ${{ inputs.galaxy_api_key }}
